@@ -1,0 +1,10 @@
+id: kidev.multi-cams
+name: Multi cams
+version: 0.1.0
+author: kidev
+description: Split the screen in two and move each half's camera, the one under the mouse.
+proleak: ">=0.1"
+entry: main.py
+icon: icon.png
+update:
+  github: LegionTD2-Modding/multi-cams
