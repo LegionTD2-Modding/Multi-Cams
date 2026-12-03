@@ -1,9 +1,9 @@
 id: kidev.multi-cams
-name: Multi cams
-version: 1.0.0
+name: Multi Cams
+version: 1.0.2
 author: kidev
-description: Split the screen in two and move each half's camera, the one under the mouse.
-proleak: ">=0.1"
+description: Split the screen in two and move each half's camera independently.
+proleak: ">=0.3"
 entry: main.py
 icon: icon.png
 update:
